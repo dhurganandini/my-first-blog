@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cartoon Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Home Page -->
+    <div id="home" class="bike-list active">
+      <h1>Popular Cartoon</h1>
+      <div class="bike-wrapper">
+
+        <!-- shinchan -->
+        <div class="bike-card">
+          <h2>SHINCHAN</h2>
+          <img src="./image/shinchan.jpg">      
+          <button onclick="showDetails('shinchan')">Read More</button>
+        </div>
+
+        <!-- doraemon -->
+        <div class="bike-card">
+          <h2>DORAEMON</h2>
+          <img src="./image/doraemon1.jpg" alt="doraemon">
+          <button onclick="showDetails('doraemon')">Read More</button>
+        </div>
+
+        <!-- Tom and Jerry -->
+        <div class="bike-card">
+          <h2>TOM AND JERRY </h2>
+          <img src="./image/tomandjerry.jpg" alt="Tom and Jerry">
+          <button onclick="showDetails('Tom and Jerry')">Read More</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- shinchan Details -->
+    <div id="shinchan" class="bike-detail">
+      <h2>shinchan</h2>
+      <img src="./image/familyshinchan.jpg" alt="Shinchan family">
+      <p>The Noharas are an ordinary middle-class Japanese family living in the city of Kasukabe.<br>
+
+But life is far from ordinary with a kid like Shinchan in the house! .<br>
+
+While their life is filled with arguments, chaos, and embarrassment, it’s also full of love, laughter, and everyday bonding.<br>
+
+The show balances comedy with warmth, showing how the family sticks together no matter what trouble Shinchan creates.</p>
+      <button onclick="goBack()"> Back</button>
+    </div>
+
+    <!-- doraemon details -->
+    <div id="doraemon" class="bike-detail">
+      <h2>Doraemon</h2>
+      <img src="./image/doraemonfriend.jpg" alt="Doraemon">
+      <p>Doraemon is a robot cat from the 22nd century, created to be a caretaker robot.<br>
+
+Doraemon uses his gadgets to help Nobita grow into a better person<br>
+
+The value of friendship over technology<br>
+
+Doraemon may help, but in the end, Nobita must make his own decisions.<br>
+
+</p>
+      <button onclick="goBack()"> Back</button>
+    </div>
+
+    <!-- Tom and Jerry Details -->
+    <div id="Tom and Jerry" class="bike-detail">
+      <h2>Tom And Jerry</h2>
+      <img src="./image/tomjerry.jpg" alt="Tom and Jerry">
+      <p>Tom and Jerry is a classic American animated series created by William Hanna and Joseph Barbera in 1940.<br>
+
+Tom stepping on rakes or bear traps.<br>
+
+
+Jerry using clever tools like frying pans, bowling balls, or electricity.<br>
+
+Tom and Jerry rarely speak, but when they do, it’s a big moment!<br>
+
+</p>
+      <button onclick="goBack()"> Back</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
